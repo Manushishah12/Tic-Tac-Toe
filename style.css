@@ -1,0 +1,45 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    
+}
+
+body{
+    background-color: rgb(104, 218, 238);
+    text-align: center;
+}
+
+
+.game{
+    display: flex;
+    flex-wrap: wrap;
+
+    width: 330px;      
+    gap: 10px;
+
+    justify-content: center;
+    margin: 50px auto;
+}
+.box{
+    height: 100px;
+    width: 100px;
+    font-size: 40px;
+    border-radius: 1rem;
+    background-color: rgb(151, 86, 237);
+    color: antiquewhite;
+}
+
+#reset{
+    background-color: rgb(10, 0, 100);
+    color: aliceblue;
+    height: 50px;
+    width: 100px;
+    border-radius: 1rem;
+
+}
+
+#result{
+    display: none;
+    font-size: 30px;
+    font-weight: bold;
+}
